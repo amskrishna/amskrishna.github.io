@@ -23,5 +23,28 @@ a:visited{color:var(--maroon)}
 .research-grid{margin-top:0}
 .navigation a{font-size:14px}
 
-.section-masthead #faculty-name, .section-masthead #faculty-role { display: none; }
+.section-masthead #faculty-role { display: none; }
 .section-masthead #faculty-department { color: var(--maroon); font-weight: bold; }
+
+.comits-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
+  gap: clamp(28px, 4vw, 58px);
+  align-items: start;
+}
+.comits-logo { display: block; width: min(100%, 490px); height: auto; margin: 0 0 20px; }
+.comits-questions { padding-left: 1.5em; margin: 0; }
+.comits-questions li { padding-left: .3em; margin-bottom: .7em; }
+.comits-questions li::marker { color: var(--maroon); font-weight: bold; }
+.comits-poster { margin: 0; }
+.comits-poster img { width: 100%; height: auto; display: block; }
+.comits-poster figcaption { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 0; font-size: 14px; }
+.comits-poster button { background: white; color: var(--maroon); border: 1px solid currentColor; font: inherit; padding: 4px 12px; cursor: pointer; }
+.comits-call { background: var(--subtle); border-left: 3px solid var(--maroon); padding: 16px 22px; margin: 0 0 26px; }
+.comits-call h3 { margin: 0 0 6px; }
+.comits-call p { margin: 0; }
+.comits-layout .page-links { margin-top: 8px; }
+@media(max-width:760px) {
+  .comits-layout { grid-template-columns: 1fr; }
+  .comits-poster { max-width: 480px; }
+}

@@ -433,3 +433,25 @@ content:
       label: Show on website
       type: boolean
       default: true
+- name: comits
+  label: CoMITS research group
+  type: file
+  path: content/comits.json
+  format: json
+  fields:
+  - name: name
+    label: Full group name
+    type: string
+  - name: questions
+    label: Research questions
+    type: string
+    list: true
+  - name: studentRequest
+    label: Student invitation
+    type: text
+  - name: researcherRequest
+    label: Collaboration invitation
+    type: text
+  - name: deadline
+    label: Last date for requests (YYYY-MM-DD)
+    type: string
