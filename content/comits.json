@@ -1,0 +1,11 @@
+{
+  "name": "Computational Methods for Intelligent and Trustworthy Systems",
+  "questions": [
+    "When should an AI model defer a decision because it is uncertain?",
+    "Does an explanation reflect how a model reached its decision?",
+    "How can we verify what a model has forgotten after data deletion?"
+  ],
+  "studentRequest": "Please share your current programme, your availability, and the question you would most like to explore.",
+  "researcherRequest": "If you are working on a related problem, I would be glad to discuss a project we could pursue together.",
+  "deadline": "2026-12-21"
+}
